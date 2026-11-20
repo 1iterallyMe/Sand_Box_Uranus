@@ -35,6 +35,7 @@
 ExportedObj/
 .consulo/
 *.csproj
+!Tools/CoreTests/CoreTests.csproj
 *.unityproj
 *.sln
 *.suo
@@ -73,3 +74,11 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# .NET test harness build output
+Tools/CoreTests/bin/
+Tools/CoreTests/obj/
+
+# Generated IDE solution / macOS metadata
+*.slnx
+.DS_Store
