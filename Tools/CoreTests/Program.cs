@@ -60,7 +60,7 @@ internal static class Program
         TickSeconds(core, 0.5f);
         Particle p = core.Particles[0];
         float distance = NVec3.Distance(p.Position, p.Origin);
-        float expected = 30f / (1f + distance * distance);
+        float expected = 30f / MathF.Max(0.0625f, distance * distance);
         Check("inverse-square intensity", Math.Abs(p.Intensity - expected) < 0.02f,
             $"d={distance:0.00} I={p.Intensity:0.000} expected={expected:0.000}");
     }

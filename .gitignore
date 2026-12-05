@@ -82,3 +82,7 @@ Tools/CoreTests/obj/
 # Generated IDE solution / macOS metadata
 *.slnx
 .DS_Store
+
+# Python venv for the deck generator
+Tools/.venv*/
+Tools/__pycache__/

@@ -16,6 +16,10 @@ namespace SandboxUranus.Core
         private readonly List<SimBody> volumeBodies = new List<SimBody>(64);
         private readonly List<Particle> particles = new List<Particle>(8192);
         private int nextParticleId = 1;
+        private int attenuatorCount;
+
+        // Радиус, внутри которого обратные квадраты ограничены (защита от сингулярности).
+        private const float MinimumDistanceSquared = 0.0625f;
 
         public SimulationSettings Settings { get; set; } = SimulationSettings.Default;
         public Random Random { get; private set; } = new Random(SimulationSettings.Default.Seed);
@@ -23,7 +27,8 @@ namespace SandboxUranus.Core
 
         public IReadOnlyList<Particle> Particles => particles;
         public IReadOnlyList<SimBody> Bodies => bodies;
-        public int BarrierCount => barriers.Count;
+        /// <summary>Твёрдые преграды: щиты, зеркала и настраиваемые бетонные блоки.</summary>
+        public int BarrierCount => barriers.Count + attenuatorCount;
         public int ActiveParticles => particles.Count;
         public float LastTickMilliseconds { get; private set; }
 
@@ -48,6 +53,10 @@ namespace SandboxUranus.Core
             {
                 barriers.Add(body);
             }
+            if (body.Kind == BodyKind.Attenuator)
+            {
+                attenuatorCount++;
+            }
             volumeBodies.Add(body);
             BodyRegistered?.Invoke(body);
         }
@@ -57,6 +66,7 @@ namespace SandboxUranus.Core
             bodies.Clear();
             barriers.Clear();
             volumeBodies.Clear();
+            attenuatorCount = 0;
         }
 
         public void Reset()
@@ -253,8 +263,10 @@ namespace SandboxUranus.Core
         private void RefreshIntensity(ref Particle particle)
         {
             // Закон обратных квадратов + накопленный коэффициент ослабления преградами.
+            // Вблизи источника знаменатель ограничен r0² = 0.0625 (r0 = 0.25 м).
             float distanceSquared = NVec3.DistanceSquared(particle.Position, particle.Origin);
-            particle.Intensity = particle.Power * particle.Attenuation / (1f + distanceSquared);
+            particle.Intensity = particle.Power * particle.Attenuation /
+                MathF.Max(MinimumDistanceSquared, distanceSquared);
         }
     }
 }
