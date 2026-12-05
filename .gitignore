@@ -86,3 +86,6 @@ Tools/CoreTests/obj/
 # Python venv for the deck generator
 Tools/.venv*/
 Tools/__pycache__/
+
+# Local submission folder (artbook/build are uploaded to Drive)
+/Submission/
