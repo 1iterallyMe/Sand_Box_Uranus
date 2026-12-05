@@ -63,8 +63,11 @@ SandBox-Uranus/
 
 1. `File → Build Profiles → Windows` (x86_64, Mono или IL2CPP).
 2. Scene: `Assets/Scenes/SampleScene.unity`.
-3. Build → `Build/Windows/` → проверить запуск на чистой машине.
+3. Build → `Build/Win64/SandBoxUranus.exe`.
 4. Упаковать папку в `03_Build_Windows.zip` (без `_BurstDebugInformation`).
+
+**Сделано:** `Build/Win64/SandBoxUranus.exe` (106 МБ), архив
+`Build/SandBoxUranus_Windows.zip` (39 МБ, Burst-папка удалена).
 
 ## 5. Репозиторий
 
@@ -98,6 +101,6 @@ SandBox-Uranus/
 - [ ] Артбук по шаблону (команда).
 - [ ] GIF/скриншоты из билда для слайдов 3–5.
 - [ ] Заполнить `Tech_Template.pptx` и собрать `01_Presentation...pptx`.
-- [ ] Собрать `03_Build_Windows.zip`.
+- [x] Собрать Windows-билд: `Build/SandBoxUranus_Windows.zip`.
 - [ ] Открыть доступ к GitHub и записать ссылку в `04_GitHub.txt`.
 - [ ] Загрузить папку на Google Drive.

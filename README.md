@@ -160,6 +160,10 @@ mesh/material у `ParticleInstancedRenderer`, привязки `UIManager`.
 3. Scene: `Assets/Scenes/SampleScene.unity`.
 4. Build → `Build/Windows/` → упаковать в ZIP.
 
+Готовый билд уже собран в этом окружении:
+`Build/Win64/SandBoxUranus.exe` (106 МБ), архив —
+`Build/SandBoxUranus_Windows.zip` (39 МБ, без Burst-папки).
+
 ## 10. Документация и сдача
 
 * `Documentation/PRESENTATION_TECH.md` — содержание тех. презентации по шаблону
