@@ -296,8 +296,16 @@ namespace SandboxUranus.Runtime
             emitter.BeamJitterDegrees = Mathf.Clamp(coneAngle, 0.05f, 15f);
             if (currentScene.Emitter != null)
             {
-                emitter.Position = currentScene.Emitter.position.ToSim();
-                emitter.Direction = currentScene.Emitter.forward.ToSim();
+                // У модельного излучателя сопло вынесено в дочерний Muzzle:
+                // позиция источника = сопло, направление = forward сопла.
+                Transform source = currentScene.Emitter;
+                Transform muzzle = source.Find("Muzzle");
+                if (muzzle != null)
+                {
+                    source = muzzle;
+                }
+                emitter.Position = source.position.ToSim();
+                emitter.Direction = source.forward.ToSim();
             }
 
             activeObjectCount = 0;

@@ -26,14 +26,14 @@ namespace SandboxUranus.View
 
         public override SimBody CreateBody()
         {
-            return new ModeratorBody { Radius = baseScale.x * SizeMultiplier * 0.82f, GasDensity = gasDensity };
+            return new ModeratorBody { Radius = baseScale.x * SizeMultiplier * 0.5f, GasDensity = gasDensity };
         }
 
         protected override void SyncDimensions()
         {
             if (Body is ModeratorBody body)
             {
-                body.Radius = baseScale.x * SizeMultiplier * 0.82f;
+                body.Radius = baseScale.x * SizeMultiplier * 0.5f;
                 body.GasDensity = gasDensity;
             }
         }
