@@ -29,7 +29,6 @@ MonoBehaviour:
   m_StripUnusedVariants: 1
   m_StripScreenCoordOverrideVariants: 1
   supportRuntimeDebugDisplay: 0
-  m_EnableRenderGraph: 0
   m_Settings:
     m_SettingsList:
       m_List:
@@ -75,7 +74,6 @@ MonoBehaviour:
       - rid: 6852985685364965380
       - rid: 6852985685364965381
       - rid: 6852985685364965384
-      - rid: 6852985685364965385
       - rid: 6852985685364965392
       - rid: 6852985685364965394
       - rid: 8712630790384254976
@@ -83,6 +81,7 @@ MonoBehaviour:
       - rid: 3574875604298760194
       - rid: 3574875604298760197
       - rid: 3574875604298760198
+      - rid: 3574875604298760200
       - rid: 3574875604298760203
       - rid: 3574875604298760205
   m_AssetVersion: 10
@@ -115,8 +114,6 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: -2
-      type: {class: , ns: , asm: }
     - rid: 3503841308323610627
       type: {class: WorldRenderPipelineResources, ns: UnityEngine.PathTracing.Core, asm: Unity.PathTracing.Runtime}
       data:
@@ -380,7 +377,6 @@ MonoBehaviour:
       type: {class: RenderGraphSettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Version: 0
-        m_EnableRenderCompatibilityMode: 0
     - rid: 6852985685364965386
       type: {class: GPUResidentDrawerResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.GPUDriven.Runtime}
       data:

@@ -335,12 +335,12 @@ namespace SandboxUranus.EditorTools
 
             foreach (var name in new[] { "Scene 1 - Concrete", "Scene 2 - Mirror and Magnet", "Scene 3 - Secondary Emission" })
             {
-                var scene = presets.transform.Find(name);
-                if (scene == null)
+                var presetScene = presets.transform.Find(name);
+                if (presetScene == null)
                 {
                     continue;
                 }
-                var deck = scene.Find("Deck");
+                var deck = presetScene.Find("Deck");
                 if (deck != null)
                 {
                     deck.localPosition = Vector3.zero;
