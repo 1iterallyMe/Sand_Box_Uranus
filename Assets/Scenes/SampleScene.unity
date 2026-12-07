@@ -5443,13 +5443,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.28028667, y: 0.2825379, z: -0.08671056, w: -0.9132869}
-  m_LocalPosition: {x: 7, y: 9, z: -13}
+  m_LocalRotation: {x: 0.16828139, y: 0.7831036, z: -0.24033074, w: 0.548335}
+  m_LocalPosition: {x: -10, y: 8, z: 5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 34.122, y: 110, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6188,7 +6188,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 797108528}
   m_LocalEulerAnglesHint: {x: 10, y: 180, z: 90}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -7126,7 +7126,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &401436954
 Transform:
   m_ObjectHideFlags: 0
@@ -14013,7 +14013,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 797108528}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -14033,15 +14033,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -14104,8 +14104,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 931c41d4387fe49788b000a4ed46b468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SandboxUranus.View.MagnetObject
-  displayName: Object
-  fieldStrength: 2.5
+  displayName: Magnet B (off)
+  fieldStrength: 0
 --- !u!114 &754457770
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14145,6 +14145,11 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0.1, z: 0}
+--- !u!4 &754457772 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
+  m_PrefabInstance: {fileID: 754457767}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &756662092
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14873,7 +14878,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &797108528
 Transform:
   m_ObjectHideFlags: 0
@@ -14892,6 +14897,9 @@ Transform:
   - {fileID: 1214679466}
   - {fileID: 750442659}
   - {fileID: 1476547373}
+  - {fileID: 1238050685}
+  - {fileID: 754457772}
+  - {fileID: 1370626502}
   - {fileID: 793773444}
   - {fileID: 432801900}
   - {fileID: 1966703820}
@@ -14910,6 +14918,8 @@ Transform:
   - {fileID: 1001599459}
   - {fileID: 1114277795}
   - {fileID: 2092792591}
+  - {fileID: 1475897665}
+  - {fileID: 373622313}
   - {fileID: 931211937}
   m_Father: {fileID: 2061185213}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -23012,7 +23022,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 797108528}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -23032,15 +23042,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -23103,8 +23113,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 931c41d4387fe49788b000a4ed46b468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SandboxUranus.View.MagnetObject
-  displayName: Object
-  fieldStrength: 2.5
+  displayName: Magnet A
+  fieldStrength: 3
 --- !u!114 &1238050683
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23144,6 +23154,11 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0.1, z: 0}
+--- !u!4 &1238050685 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
+  m_PrefabInstance: {fileID: 1238050680}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1241693876
 GameObject:
   m_ObjectHideFlags: 0
@@ -24856,7 +24871,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 797108528}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24876,15 +24891,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -24947,8 +24962,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 931c41d4387fe49788b000a4ed46b468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SandboxUranus.View.MagnetObject
-  displayName: Object
-  fieldStrength: 2.5
+  displayName: Magnet C (off)
+  fieldStrength: 0
 --- !u!114 &1370626500
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24988,6 +25003,11 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0.1, z: 0}
+--- !u!4 &1370626502 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bce2123d3ed012c47a425f938afb082e, type: 3}
+  m_PrefabInstance: {fileID: 1370626497}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1373743432
 GameObject:
   m_ObjectHideFlags: 0
@@ -26539,7 +26559,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 797108528}
   m_LocalEulerAnglesHint: {x: 10, y: 180, z: 90}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -40090,10 +40110,5 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 1400152367}
   - {fileID: 1590323810}
-  - {fileID: 1475897665}
-  - {fileID: 373622313}
   - {fileID: 1365408709}
-  - {fileID: 1238050680}
-  - {fileID: 754457767}
-  - {fileID: 1370626497}
   - {fileID: 1142034867}
